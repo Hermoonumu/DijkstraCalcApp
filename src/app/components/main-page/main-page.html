@@ -117,7 +117,7 @@
     <div id="centerBox">
       <div id="top">
         <h1 style="margin: 0; font-size: 36px">
-          Dijkstra Algorithm Calculator
+          Калькулятор Алгориту Дейкстри
         </h1>
         <div
           style="
@@ -129,7 +129,7 @@
           "
         >
           <p style="margin: 0 30px 0 0; font-weight: bold; font-size: 30px">
-            Graph type:
+            Тип графу:
           </p>
           @if(vertices.size<1||orientedNotNoriented){
           <button
@@ -137,7 +137,7 @@
             [style.background-color]="orientedActive"
             (click)="switchGraphType(true)"
           >
-            Oriented
+            Орієнтований
           </button>
           } @if(vertices.size<1||!orientedNotNoriented){
           <button
@@ -145,7 +145,7 @@
             style="height: 100%; border-radius: 5px"
             [style.background-color]="NorientedActive"
           >
-            Not oriented
+            Не орієнтований
           </button>
           }
         </div>
@@ -216,7 +216,7 @@
               margin-top: 15px;
             "
           >
-            NUKE LIST
+            Стерти список
           </button>
         </div>
         <div
@@ -244,13 +244,13 @@
             "
             (ngSubmit)="calculatePath()"
           >
-            <p style="margin: 0 15px 0 0">Start node:</p>
+            <p style="margin: 0 15px 0 0">Початкова верш:</p>
             <input name="start" type="number" required [(ngModel)]="start" />
-            <p style="margin: 0 15px 0 0">End node:</p>
+            <p style="margin: 0 15px 0 0">Кінцева верш:</p>
             <input name="end" type="number" required [(ngModel)]="end" />
-            <button type="submit">CALCULATE!!!!</button>
+            <button type="submit">ОБРАХУВАТИ!!!!</button>
           </form>
-          <p style="font-size: 3vw">Resulting path:</p>
+          <p style="font-size: 3vw">Найкоротший шлях:</p>
           <div
             style="
               display: flex;
